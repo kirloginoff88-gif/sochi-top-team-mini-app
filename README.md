@@ -1,0 +1,1 @@
+# sochi-top-team-mini-app
